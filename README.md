@@ -1,5 +1,10 @@
 # CampusKart 🛒
 
+
+**Live demo:** https://campuskart-omega-cyan.vercel.app (API: https://campuskart-api-8jzu.onrender.com/health)
+
+Demo login: `arul@campus.edu` / `demo1234`
+
 **Buy & sell on campus.** A full-stack marketplace built for college students to buy and sell books, cycles, electronics, furniture, notes, and more — within their own campus community.
 
 <!-- Screenshots: add screenshots here, e.g. ![Home](docs/screenshot-home.png) -->
