@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+html { scroll-behavior: smooth; }
+body {
+  @apply bg-charcoal-950 text-slate-100 antialiased;
+  background-image:
+    radial-gradient(900px 500px at 15% -10%, rgba(59,130,246,.18), transparent 60%),
+    radial-gradient(800px 500px at 90% 0%, rgba(139,92,246,.16), transparent 60%),
+    radial-gradient(700px 500px at 50% 110%, rgba(34,211,238,.10), transparent 60%);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 via-violet-600 to-cyan-500 px-5 py-2.5 text-sm font-semibold text-white shadow-glow transition hover:brightness-110 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-sm font-medium text-slate-200 transition hover:border-white/25 hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-danger {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-2.5 text-sm font-medium text-red-300 transition hover:bg-red-500/20 disabled:opacity-60;
+  }
+  .input {
+    @apply w-full rounded-xl border border-white/10 bg-charcoal-800/80 px-4 py-2.5 text-sm text-slate-100 placeholder:text-slate-500 outline-none transition focus:border-violet-500/70 focus:ring-2 focus:ring-violet-500/30;
+  }
+  .label { @apply mb-1.5 block text-sm font-medium text-slate-300; }
+  .card {
+    @apply rounded-2xl border border-white/10 bg-charcoal-900/80 shadow-xl backdrop-blur;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full border border-white/10 bg-white/5 px-2.5 py-1 text-xs font-medium text-slate-300;
+  }
+  .gradient-text {
+    @apply bg-gradient-to-r from-blue-400 via-violet-400 to-cyan-300 bg-clip-text text-transparent;
+  }
+}
+
+select.input option { background: #171726; color: #e2e8f0; }
